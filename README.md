@@ -1,213 +1,165 @@
 # 🚀 AI Startup Simulator
 
-An AI-powered multi-agent system that transforms a simple startup idea into a complete, structured business plan using LLMs and LangGraph.
+An AI-powered Multi-Agent Startup Simulation Platform that leverages Large Language Models (LLMs) to generate startup ideas, conduct market research, create business plans, and develop growth strategies. The project demonstrates how multiple AI agents can collaborate to simulate the decision-making process of a real startup team.
 
----
+## 🚀 Features
 
-## 📌 Overview
+* 💡 AI-Powered Startup Idea Generation
+* 📊 Automated Market Research & Competitor Analysis
+* 📈 Business Model & Revenue Strategy Creation
+* 🎯 Product Validation & Target Audience Identification
+* 🤖 Multi-Agent Collaboration Framework
+* 📝 AI-Generated Business Plans
+* 📋 Strategic Growth Recommendations
+* ⚡ End-to-End Startup Simulation Workflow
 
-AI Startup Simulator is a full-stack application that takes a user’s startup idea and generates a professional business plan using multiple AI agents.
+## 🏗️ Project Architecture
 
-It demonstrates:
-- Multi-agent AI architecture
-- Workflow orchestration using LangGraph
-- Real-time frontend + backend integration
-- Document generation (DOCX)
-
----
-
-## 🧠 How It Works
-
-1. User enters a startup idea
-2. LangGraph orchestrates multiple AI agents
-3. Each agent performs a specific task:
-   - Idea refinement
-   - Market analysis
-   - Business model generation
-   - Growth strategy creation
-4. Results are combined into a structured business plan
-5. Output is:
-   - Displayed on frontend
-   - Available for download as DOCX
-
----
-
-## 🧩 Architecture
-```bash
+```text
 User Input
-      ↓
-LangGraph Workflow
-      ↓
-[ Ideation Agent ]
-      ↓
-[Market_Research_Agent], [Business_Model_Agent],  [Growth_Strategy_Agent]
-      ↓
-Final Node
-      ↓
-Formatted Business Plan Output
-      ↓
-Frontend + DOCX Download
+      │
+      ▼
+Idea Generation Agent
+      │
+      ▼
+Market Research Agent
+      │
+      ▼
+Business Strategy Agent
+      │
+      ▼
+Financial Planning Agent
+      │
+      ▼
+Growth & Marketing Agent
+      │
+      ▼
+Final Startup Report
 ```
 
----
+## 🛠️ Tech Stack
 
-## 🤖 AI Agents
-
-### 1. Ideation Agent
-- Refines the startup idea
-- Defines problem, users, and value proposition
-
-### 2. Market Research Agent
-- Market demand
-- Competitors
-- Trends
-- Market size
-
-### 3. Business Agent
-- Revenue streams
-- Pricing strategy
-- Cost structure
-- Partnerships
-
-### 4. Growth Strategy Agent
-- Marketing channels
-- User acquisition
-- Growth strategy
-
----
-
-## ⚙️ Tech Stack
-
-### 🧠 AI & Backend
-- Python
-- FastAPI
-- LangGraph
-- Ollama (LLM - Mistral model)
-
-### 🌐 Frontend
-- HTML
-- CSS
-- JavaScript (Vanilla)
-
-### 📄 Document Generation
-- python-docx
-
----
-
-## 🔥 Features
-
-- ✅ Multi-agent AI system
-- ✅ LangGraph workflow orchestration
-- ✅ Structured business plan generation
-- ✅ Real-time frontend rendering
-- ✅ DOCX export functionality
-- ✅ Clean UI
-- ✅ Modular architecture
-
----
+* Python
+* Large Language Models (LLMs)
+* LangGraph
+* LangChain
+* Ollama / OpenAI APIs
+* Streamlit
+* JSON
+* Prompt Engineering
 
 ## 📂 Project Structure
-```bash
-AI-STARTUP-SIMULATOR/
+
+```text
+AI-Startup-Simulator/
 │
 ├── agents/
-│ ├── ideation_agent.py
-│ ├── market_research_agent.py
-│ ├── business_agent.py
-│ └── growth_strategy_agent.py
-│
-├── graph/
-│ └── workflow.py
-│
-├── utils/
-│ └── formatter.py
-│
-├── llm/
-│ └── ollama_client.py
-│
-├── frontend/
-│ ├── index.html
-│ ├── style.css
-│ └── script.js
-│
-├── outputs/
-│ └── business_plan.docx
-│
-└── main.py
-└── requirements.txt
-└── README.md
-└── .gitignore
+├── workflows/
+├── prompts/
+├── reports/
+├── app.py
+├── requirements.txt
+├── README.md
+└── assets/
 ```
 
----
+## ⚙️ Installation
 
-## 🚀 Getting Started
+### Clone the Repository
 
-### 1. Clone Repository
 ```bash
-git clone https://github.com/VGayathrireddy/ai-multi-agent-startup-simulator
-cd ai-multi-agent-startup-simulator
+git clone https://github.com/your-username/AI-Startup-Simulator.git
+cd AI-Startup-Simulator
 ```
 
-### 2. Install Dependencies
+### Create Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### Activate Environment
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Linux/Mac:
+
+```bash
+source venv/bin/activate
+```
+
+### Install Dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
-### 3. Run Ollama (LLM)
+
+## ▶️ Run the Application
+
 ```bash
-ollama run mistral
+python app.py
 ```
 
-### 4. Start Backend
+or
+
 ```bash
-uvicorn main:app --reload
+streamlit run app.py
 ```
 
-### 5. Open Frontend
-Open:
-```bash
-frontend/index.html
-```
+## 📊 Workflow
 
-📸 Output Example
+1. User provides a startup domain or problem statement.
+2. Idea Generation Agent creates innovative startup concepts.
+3. Market Research Agent analyzes opportunities and competitors.
+4. Business Strategy Agent develops business models and revenue streams.
+5. Financial Planning Agent evaluates feasibility and potential risks.
+6. Growth Agent proposes marketing and scaling strategies.
+7. Final report is generated with actionable startup insights.
 
-The system generates:
+## 🎯 Applications
 
-- Executive Summary
-- Product & Problem
-- Market Analysis
-- Business Model
-- Growth Strategy
+* Entrepreneurship Education
+* Startup Ideation
+* Business Strategy Development
+* Product Validation
+* Market Opportunity Analysis
+* Innovation Workshops
 
-👉 Fully structured business plan
+## 📸 Screenshots
 
-📥 API Endpoints
-Generate Plan
-```bash
-GET /generate?prompt=your_idea
-```
-Download DOCX
-```bash
-GET /download?prompt=your_idea
-```
----
+Add screenshots of:
 
-💡 Key Highlights
-- Uses LangGraph instead of traditional pipelines
-- Demonstrates real-world AI orchestration
-- Converts raw idea → structured business plan
-- Strong example of AI + Full Stack Integration
+* Home Dashboard
+* Startup Idea Generation
+* Market Research Results
+* Business Plan Output
+* Final Startup Report
 
-🧠 Future Improvements
-- PDF export with styled templates
-- User authentication
-- Save & history feature
-- Advanced UI (React / Tailwind)
-- Multi-language support
-- Deployment (Docker + Cloud)
+## 🔮 Future Enhancements
 
----
+* Investor Pitch Deck Generation
+* Real-Time Market Data Integration
+* Multi-Industry Startup Simulation
+* Team Collaboration Features
+* Cloud Deployment
+* Advanced Financial Forecasting
 
-⭐ If you like this project
+## 🤝 Contributing
 
-Give it a star ⭐ and share your feedback!
+Contributions are welcome. Feel free to fork the repository and submit pull requests.
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+## 👨‍💻 Author
+
+KOSANA YASWANTH SAI
+
+B.Tech CSE (AI & DS)
+
+Aspiring AI Engineer | Generative AI | AI Agents | Machine Learning | LLM Applications
